@@ -14,6 +14,8 @@ use ckb_testtool::{
 // See https://github.com/xxuejie/ckb-native-build-sample/blob/main/tests/src/tests.rs for more examples
 
 
+// second-contract calls dummy-contract
+// second-contract expects that dummy-contract is deployed as a cell dep at index 1 (hardcoded in script)
 #[test]
 fn test_cross_contract_call(){
     //deploy two contracts
